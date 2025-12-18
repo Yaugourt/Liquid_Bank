@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Inter, Cinzel, JetBrains_Mono } from "next/font/google";
+import { Inter, Outfit, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
 const inter = Inter({
@@ -8,8 +8,8 @@ const inter = Inter({
   display: "swap",
 });
 
-const cinzel = Cinzel({
-  variable: "--font-serif",
+const outfit = Outfit({
+  variable: "--font-heading",
   subsets: ["latin"],
   display: "swap",
 });
@@ -38,7 +38,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark scroll-smooth">
-      <body className={`${inter.variable} ${cinzel.variable} ${jetbrainsMono.variable} antialiased bg-brand-main text-white`}>
+      <body className={`${inter.variable} ${outfit.variable} ${jetbrainsMono.variable} antialiased bg-brand-main text-white`}>
         {children}
       </body>
     </html>

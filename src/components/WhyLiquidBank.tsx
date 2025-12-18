@@ -11,7 +11,7 @@ const reasons = [
         ),
         title: 'Distribution',
         description: 'Built on Liquid Terminal (open source)',
-        gradient: 'from-blue-500 to-cyan-400',
+        color: 'bg-brand-accent/20 text-brand-accent',
     },
     {
         icon: (
@@ -21,7 +21,7 @@ const reasons = [
         ),
         title: 'Infrastructure',
         description: 'Powered by Enigma Validator',
-        gradient: 'from-purple-500 to-pink-400',
+        color: 'bg-brand-success/20 text-brand-success',
     },
     {
         icon: (
@@ -31,7 +31,7 @@ const reasons = [
         ),
         title: 'First-mover',
         description: 'Only B2B suite for HyperLiquid',
-        gradient: 'from-amber-500 to-orange-400',
+        color: 'bg-brand-gold/20 text-brand-gold',
     },
     {
         icon: (
@@ -41,7 +41,7 @@ const reasons = [
         ),
         title: 'Self-custody',
         description: 'Your keys, your funds',
-        gradient: 'from-green-500 to-emerald-400',
+        color: 'bg-brand-accent/20 text-brand-accent',
     },
 ];
 
@@ -75,18 +75,18 @@ export default function WhyLiquidBank() {
             <div className="section-container">
                 {/* Section badge */}
                 <div className="text-center mb-12">
-                    <span className="inline-block px-4 py-1.5 rounded-full bg-[#0066FF]/10 text-[#00D4FF] text-sm font-medium border border-[#0066FF]/20">
+                    <span className="inline-block px-3 py-1.5 rounded-full bg-brand-success/10 text-brand-success text-xs font-bold uppercase tracking-wider border border-brand-success/20">
                         Why Us
                     </span>
                 </div>
 
                 {/* Headline */}
                 <h2
-                    className={`text-3xl md:text-5xl font-bold text-white text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                    className={`text-3xl md:text-5xl font-serif text-white text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
                     Why{' '}
-                    <span className="gradient-text">Liquid Bank</span>?
+                    <span className="text-brand-success drop-shadow-[0_0_15px_rgba(74,222,128,0.3)]">Liquid Terminal</span>?
                 </h2>
 
                 {/* Reasons Grid */}
@@ -94,20 +94,20 @@ export default function WhyLiquidBank() {
                     {reasons.map((reason, index) => (
                         <div
                             key={reason.title}
-                            className={`group p-6 rounded-2xl glass-card text-center transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                            className={`group p-6 rounded-2xl glass-card text-center transition-all duration-700 hover:bg-brand-secondary/80 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                                 }`}
                             style={{ transitionDelay: `${150 + index * 100}ms` }}
                         >
                             {/* Icon */}
-                            <div className={`w-14 h-14 mx-auto rounded-xl bg-gradient-to-br ${reason.gradient} flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform duration-300`}>
+                            <div className={`w-14 h-14 mx-auto rounded-xl ${reason.color} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                                 {reason.icon}
                             </div>
 
                             {/* Content */}
-                            <h3 className="text-lg font-semibold text-white mb-2">
+                            <h3 className="text-lg font-serif font-bold text-white mb-2">
                                 {reason.title}
                             </h3>
-                            <p className="text-gray-400 text-sm">
+                            <p className="text-zinc-500 text-sm">
                                 {reason.description}
                             </p>
                         </div>

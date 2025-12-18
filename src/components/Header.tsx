@@ -25,16 +25,16 @@ export default function Header() {
     return (
         <header
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled
-                    ? 'bg-[#0a0b14]/90 backdrop-blur-lg border-b border-white/5'
-                    : 'bg-transparent'
+                ? 'bg-brand-secondary/80 backdrop-blur-md border-b border-white/5 shadow-xl shadow-black/20'
+                : 'bg-transparent'
                 }`}
         >
             <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
                 {/* Logo */}
                 <a href="#" className="flex items-center gap-2 group">
-                    <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0066FF] to-[#00D4FF] flex items-center justify-center">
+                    <div className="w-10 h-10 rounded-xl bg-brand-accent/10 flex items-center justify-center border border-brand-accent/20 group-hover:bg-brand-accent/20 transition-all">
                         <svg
-                            className="w-6 h-6 text-white"
+                            className="w-6 h-6 text-brand-accent"
                             fill="none"
                             stroke="currentColor"
                             viewBox="0 0 24 24"
@@ -47,8 +47,8 @@ export default function Header() {
                             />
                         </svg>
                     </div>
-                    <span className="text-xl font-bold text-white group-hover:text-[#00D4FF] transition-colors">
-                        Liquid Bank
+                    <span className="text-lg font-serif tracking-wide text-white group-hover:text-brand-accent transition-colors">
+                        Liquid Terminal
                     </span>
                 </a>
 
@@ -58,7 +58,7 @@ export default function Header() {
                         <a
                             key={link.href}
                             href={link.href}
-                            className="text-sm text-gray-400 hover:text-white transition-colors"
+                            className="text-sm font-medium text-white/60 hover:text-white hover:scale-105 transition-all"
                         >
                             {link.label}
                         </a>
@@ -68,15 +68,15 @@ export default function Header() {
                 {/* CTA Button */}
                 <a
                     href="#cta"
-                    className="hidden md:flex items-center gap-2 px-5 py-2.5 rounded-full glow-button text-white text-sm font-medium"
+                    className="hidden md:flex items-center gap-2 px-5 py-2.5 rounded-lg bg-brand-accent text-brand-tertiary text-sm font-bold hover:bg-brand-accent/90 transition-all shadow-[0_0_20px_-5px_rgba(131,233,255,0.4)] hover:shadow-[0_0_25px_-5px_rgba(131,233,255,0.6)]"
                 >
-                    Join Waitlist
+                    Get Access
                 </a>
 
                 {/* Mobile Menu Button */}
                 <button
                     onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                    className="md:hidden text-white p-2"
+                    className="md:hidden text-white p-2 hover:bg-white/5 rounded-lg transition-colors"
                     aria-label="Toggle menu"
                 >
                     <svg
@@ -106,14 +106,14 @@ export default function Header() {
 
             {/* Mobile Menu */}
             {mobileMenuOpen && (
-                <div className="md:hidden bg-[#0a0b14]/95 backdrop-blur-lg border-t border-white/5">
-                    <nav className="flex flex-col px-6 py-4 gap-4">
+                <div className="md:hidden bg-brand-secondary/95 backdrop-blur-xl border-t border-white/5 absolute w-full left-0 top-full">
+                    <nav className="flex flex-col px-6 py-6 gap-4">
                         {navLinks.map((link) => (
                             <a
                                 key={link.href}
                                 href={link.href}
                                 onClick={() => setMobileMenuOpen(false)}
-                                className="text-gray-400 hover:text-white transition-colors py-2"
+                                className="text-white/60 hover:text-white transition-colors py-2 text-lg font-medium"
                             >
                                 {link.label}
                             </a>
@@ -121,9 +121,9 @@ export default function Header() {
                         <a
                             href="#cta"
                             onClick={() => setMobileMenuOpen(false)}
-                            className="mt-2 text-center px-5 py-3 rounded-full glow-button text-white font-medium"
+                            className="mt-4 text-center px-5 py-4 rounded-lg bg-brand-accent text-brand-tertiary font-bold"
                         >
-                            Join Waitlist
+                            Get Access
                         </a>
                     </nav>
                 </div>

@@ -30,14 +30,14 @@ export default function Footer() {
     };
 
     return (
-        <footer className="border-t border-white/5">
+        <footer className="border-t border-white/5 bg-brand-main">
             <div className="section-container py-12 md:py-16">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     {/* Logo */}
                     <div className="flex items-center gap-2">
-                        <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#0066FF] to-[#00D4FF] flex items-center justify-center">
+                        <div className="w-10 h-10 rounded-xl bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center">
                             <svg
-                                className="w-6 h-6 text-white"
+                                className="w-6 h-6 text-brand-accent"
                                 fill="none"
                                 stroke="currentColor"
                                 viewBox="0 0 24 24"
@@ -50,7 +50,7 @@ export default function Footer() {
                                 />
                             </svg>
                         </div>
-                        <span className="text-xl font-bold text-white">Liquid Bank</span>
+                        <span className="text-xl font-serif font-bold text-white">Liquid Terminal</span>
                     </div>
 
                     {/* Links */}
@@ -59,7 +59,7 @@ export default function Footer() {
                             <a
                                 key={link.label}
                                 href={link.href}
-                                className="text-gray-400 hover:text-white transition-colors text-sm"
+                                className="text-zinc-400 hover:text-white transition-colors text-sm"
                             >
                                 {link.label}
                             </a>
@@ -72,7 +72,7 @@ export default function Footer() {
                             <a
                                 key={link.label}
                                 href={link.href}
-                                className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 transition-all"
+                                className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-zinc-400 hover:text-brand-accent hover:bg-brand-accent/10 transition-all"
                                 aria-label={link.label}
                             >
                                 {link.icon}
@@ -82,11 +82,11 @@ export default function Footer() {
                 </div>
 
                 {/* Bottom */}
-                <div className="mt-12 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+                <div className="mt-12 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-zinc-500">
                     <p>© 2025 Liquid Solutions</p>
                     <p className="flex items-center gap-2">
                         Built for{' '}
-                        <span className="gradient-text font-medium">HyperLiquid</span>
+                        <span className="text-brand-accent font-medium">HyperLiquid</span>
                     </p>
                 </div>
             </div>

@@ -11,7 +11,7 @@ const features = [
         ),
         title: 'Treasury',
         description: 'Multisig, approvals, dashboard',
-        color: 'from-blue-500 to-cyan-400',
+        color: 'bg-brand-accent/20 text-brand-accent',
     },
     {
         icon: (
@@ -21,7 +21,7 @@ const features = [
         ),
         title: 'Cards',
         description: 'Corporate & personal Visa',
-        color: 'from-purple-500 to-pink-400',
+        color: 'bg-brand-success/20 text-brand-success',
     },
     {
         icon: (
@@ -31,7 +31,7 @@ const features = [
         ),
         title: 'Invoicing',
         description: 'Quotes, invoices, crypto payments',
-        color: 'from-green-500 to-emerald-400',
+        color: 'bg-brand-gold/20 text-brand-gold',
     },
     {
         icon: (
@@ -41,7 +41,7 @@ const features = [
         ),
         title: 'Expenses',
         description: 'Tracking, receipts, policies',
-        color: 'from-orange-500 to-amber-400',
+        color: 'bg-brand-accent/20 text-brand-accent',
     },
     {
         icon: (
@@ -51,7 +51,7 @@ const features = [
         ),
         title: 'Payroll',
         description: 'Salaries, streaming, multi-currency',
-        color: 'from-rose-500 to-red-400',
+        color: 'bg-brand-success/20 text-brand-success',
     },
     {
         icon: (
@@ -61,7 +61,7 @@ const features = [
         ),
         title: 'Accounting',
         description: 'Reports, export, integrations',
-        color: 'from-indigo-500 to-violet-400',
+        color: 'bg-brand-gold/20 text-brand-gold',
     },
 ];
 
@@ -95,22 +95,22 @@ export default function Solution() {
             <div className="section-container">
                 {/* Section badge */}
                 <div className="text-center mb-12">
-                    <span className="inline-block px-4 py-1.5 rounded-full bg-[#0066FF]/10 text-[#00D4FF] text-sm font-medium border border-[#0066FF]/20">
+                    <span className="inline-block px-3 py-1.5 rounded-full bg-brand-accent/10 text-brand-accent text-xs font-bold uppercase tracking-wider border border-brand-accent/20">
                         The Solution
                     </span>
                 </div>
 
                 {/* Headline */}
                 <h2
-                    className={`text-3xl md:text-5xl font-bold text-white text-center mb-6 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                    className={`text-3xl md:text-5xl font-serif text-white text-center mb-6 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
                     One platform.{' '}
-                    <span className="gradient-text">Everything integrated.</span>
+                    <span className="text-brand-accent drop-shadow-[0_0_15px_rgba(131,233,255,0.3)]">Everything integrated.</span>
                 </h2>
 
                 <p
-                    className={`text-gray-400 text-center text-lg max-w-xl mx-auto mb-16 transition-all duration-700 delay-100 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                    className={`text-white/40 text-center text-lg max-w-xl mx-auto mb-16 transition-all duration-700 delay-100 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
                     All the tools you need to manage your crypto finances in one place.
@@ -121,28 +121,25 @@ export default function Solution() {
                     {features.map((feature, index) => (
                         <div
                             key={feature.title}
-                            className={`group relative p-6 rounded-2xl glass-card transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                            className={`group relative p-6 rounded-2xl glass-card transition-all duration-700 hover:bg-brand-secondary/80 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                                 }`}
                             style={{ transitionDelay: `${150 + index * 75}ms` }}
                         >
-                            {/* Gradient border on hover */}
-                            <div className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${feature.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`} />
-
                             {/* Icon */}
-                            <div className={`w-14 h-14 rounded-xl bg-gradient-to-br ${feature.color} flex items-center justify-center text-white mb-4`}>
+                            <div className={`w-14 h-14 rounded-xl ${feature.color} flex items-center justify-center mb-4 transition-transform group-hover:scale-110`}>
                                 {feature.icon}
                             </div>
 
                             {/* Content */}
-                            <h3 className="text-xl font-semibold text-white mb-2">
+                            <h3 className="text-xl font-serif font-bold text-white mb-2">
                                 {feature.title}
                             </h3>
-                            <p className="text-gray-400">
+                            <p className="text-zinc-500 text-sm">
                                 {feature.description}
                             </p>
 
                             {/* Arrow */}
-                            <div className="mt-4 text-gray-500 group-hover:text-white transition-colors">
+                            <div className="mt-4 text-zinc-600 group-hover:text-brand-accent transition-colors">
                                 <svg className="w-5 h-5 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                                 </svg>

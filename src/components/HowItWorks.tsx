@@ -65,24 +65,24 @@ export default function HowItWorks() {
             <div className="section-container">
                 {/* Section badge */}
                 <div className="text-center mb-12">
-                    <span className="inline-block px-4 py-1.5 rounded-full bg-[#0066FF]/10 text-[#00D4FF] text-sm font-medium border border-[#0066FF]/20">
+                    <span className="inline-block px-3 py-1.5 rounded-full bg-brand-gold/10 text-brand-gold text-xs font-bold uppercase tracking-wider border border-brand-gold/20">
                         How It Works
                     </span>
                 </div>
 
                 {/* Headline */}
                 <h2
-                    className={`text-3xl md:text-5xl font-bold text-white text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+                    className={`text-3xl md:text-5xl font-serif text-white text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
                         }`}
                 >
                     Get started in{' '}
-                    <span className="gradient-text">3 simple steps</span>
+                    <span className="text-brand-gold drop-shadow-[0_0_15px_rgba(249,227,112,0.3)]">3 simple steps</span>
                 </h2>
 
                 {/* Steps */}
                 <div className="relative max-w-4xl mx-auto">
                     {/* Connection line */}
-                    <div className="hidden md:block absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#0066FF]/30 to-transparent -translate-y-1/2" />
+                    <div className="hidden md:block absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-brand-tertiary to-transparent -translate-y-1/2 border-t border-dashed border-white/20" />
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
                         {steps.map((step, index) => (
@@ -94,19 +94,19 @@ export default function HowItWorks() {
                             >
                                 {/* Step number */}
                                 <div className="relative inline-flex items-center justify-center mb-6">
-                                    <div className="w-20 h-20 rounded-2xl bg-gradient-to-br from-[#0066FF] to-[#00D4FF] flex items-center justify-center text-white">
+                                    <div className="w-20 h-20 rounded-2xl bg-brand-secondary/80 border border-white/5 flex items-center justify-center text-brand-gold backdrop-blur-md shadow-lg shadow-black/30 z-10">
                                         {step.icon}
                                     </div>
-                                    <span className="absolute -top-2 -right-2 w-8 h-8 rounded-full bg-[#121318] border-2 border-[#0066FF] flex items-center justify-center text-sm font-bold text-[#00D4FF]">
+                                    <span className="absolute -top-3 -right-3 w-8 h-8 rounded-lg bg-brand-gold flex items-center justify-center text-sm font-bold text-brand-tertiary shadow-lg z-20">
                                         {step.number}
                                     </span>
                                 </div>
 
                                 {/* Content */}
-                                <h3 className="text-xl font-semibold text-white mb-3">
+                                <h3 className="text-xl font-serif font-bold text-white mb-3">
                                     {step.title}
                                 </h3>
-                                <p className="text-gray-400 text-sm leading-relaxed">
+                                <p className="text-zinc-400 text-sm leading-relaxed">
                                     {step.description}
                                 </p>
                             </div>
